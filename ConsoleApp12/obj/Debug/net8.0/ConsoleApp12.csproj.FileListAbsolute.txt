@@ -1,0 +1,15 @@
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.exe
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.deps.json
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.runtimeconfig.json
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.dll
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\bin\Debug\net8.0\ConsoleApp12.pdb
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.AssemblyInfoInputs.cache
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.AssemblyInfo.cs
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.csproj.CoreCompileInputs.cache
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.sourcelink.json
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.dll
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\refint\ConsoleApp12.dll
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.pdb
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ConsoleApp12.genruntimeconfig.cache
+C:\Users\fmeli\OneDrive\Desktop\Code Academy\ConsoleApp 12\ConsoleApp12\ConsoleApp12\obj\Debug\net8.0\ref\ConsoleApp12.dll

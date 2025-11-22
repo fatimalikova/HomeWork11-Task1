@@ -1,10 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp 12\\ConsoleApp12\\",
+  "WorkspaceRootPath": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\consoleapp 12\\consoleapp12\\consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\code academy\\consoleapp 12\\consoleapp12\\consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\code academy\\consoleapp 12\\consoleapp12\\consoleapp12\\exceptions\\notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\exceptions\\notavailableexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\code academy\\consoleapp 12\\consoleapp12\\consoleapp12\\class\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\class\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\code academy\\consoleapp 12\\consoleapp12\\consoleapp12\\class\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\class\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\fmeli\\onedrive\\desktop\\code academy\\consoleapp 12\\consoleapp12\\consoleapp12\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC48C2C-C567-41EB-9AC4-AC1C6258DE8C}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Class\\Room.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Class\\Room.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Class\\Room.cs",
+              "RelativeToolTip": "ConsoleApp12\\Class\\Room.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:12:23.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Class\\Hotel.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Class\\Hotel.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Class\\Hotel.cs",
+              "RelativeToolTip": "ConsoleApp12\\Class\\Hotel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAADIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:07:29.115Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleApp12\\Program.cs",
-              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Program.cs",
-              "RelativeToolTip": "ConsoleApp12\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp12\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T17:05:05.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "ConsoleApp12\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:11:41.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotAvailableException.cs",
+              "DocumentMoniker": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NotAvailableException.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Exceptions\\NotAvailableException.cs",
+              "ToolTip": "C:\\Users\\fmeli\\OneDrive\\Desktop\\Code Academy\\ConsoleApp 12\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NotAvailableException.cs",
+              "RelativeToolTip": "ConsoleApp12\\Exceptions\\NotAvailableException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:26:48.301Z",
               "EditorCaption": ""
             }
           ]
